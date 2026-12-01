@@ -1,0 +1,14 @@
+# Byte-compiled Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

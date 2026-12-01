@@ -1,0 +1,7 @@
+{
+  "n_comparisons": 18,
+  "all_matched_within_0_1_pct": true,
+  "max_acc_abs_diff_pct": 0.0,
+  "max_log_loss_rel_diff_pct": 0.00010353973405546882,
+  "max_prob_abs_diff": 2.2438859585749427e-05
+}
