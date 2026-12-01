@@ -22,13 +22,13 @@ From-scratch Python implementations of **Gaussian Naive Bayes** and **L2-regular
 
 Install dependencies:
 
-```powershell
+```bash
 pip install -r requirements.txt
 ```
 
 Run the framework:
 
-```powershell
+```bash
 python main.py
 ```
 
