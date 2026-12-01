@@ -1,9 +1,9 @@
 # Probabilistic Classification & Maximum Likelihood Estimation Framework
 
-## 1. scikit-learn Parity (<0.1% Target)
-- Comparisons: **18** (3 datasets × 3 representations × 2 model families)
-- All matched within `<0.1%`: **True**
-- Max accuracy diff: **0.000000%** | Max log-loss rel diff: **0.000104%**
+## 1. scikit-learn Parity (<0.1% Tolerance)
+- **Evaluations:** 18 configurations (3 datasets × 3 representations × 2 model families)
+- **Parity Check:** All 18 configurations passed within `<0.1%` relative tolerance
+- **Max Deviation:** `0.000000%` accuracy diff | `0.000104%` log-loss relative diff
 
 | Dataset | Representation | Model Family | Scratch Acc | Sklearn Acc | Acc Diff (%) | Scratch LogLoss | Sklearn LogLoss | LogLoss Rel Diff (%) |
 |---|---|---|---:|---:|---:|---:|---:|---:|
