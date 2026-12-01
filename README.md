@@ -7,7 +7,7 @@ From-scratch Python implementations of **Gaussian Naive Bayes** and **L2-regular
 ### Gaussian Naive Bayes (MLE)
 Assuming conditional independence of features given class $y = k \in \{1, \dots, K\}$, the class posterior is modeled as:
 
-$$P(y = k \mid \mathbf{x}) \propto \hat{\pi}_k \prod_{j=1}^{d} \mathcal{N}\!\left(x_j \mid \hat{\mu}_{kj}, \hat{\sigma}_{kj}^2\right)$$
+$$P(y = k \mid \mathbf{x}) \propto \hat{\pi}_k \prod_{j=1}^{d} \mathcal{N}(x_j \mid \hat{\mu}_{kj}, \hat{\sigma}_{kj}^2\right)$$
 
 with closed-form MLE estimates over $N_k = \sum_{i=1}^{N} \mathbb{I}(y_i = k)$ training samples in class $k$:
 
