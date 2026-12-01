@@ -45,24 +45,23 @@ Across all **18 benchmark comparisons** (`3 datasets × 3 representations × 2 m
 * **Decorrelation & Naive Bayes Calibration:** On `digits`, projecting correlated pixel features onto orthogonal principal components (`corr_filtered_pca`, 39 PCs at 95.0% EVR) directly mitigates Gaussian NB's conditional independence violation—improving test accuracy from `0.7644` to `0.9067`, reducing log-loss from `4.6917` to `0.6974`, and lowering ECE from `0.2214` to `0.0495`.
 * **Collinearity Conditioning:** On `breast_cancer`, removing highly collinear features (`|r| >= 0.85`, 30 → 18 features) cuts the feature correlation matrix condition number from `99,828.1` down to `279.9`.
 
-Full 18-configuration parity, EDA/PCA, and 5-fold stratified CV variance tables are available in [`outputs/summary_report.md`](outputs/summary_report.md).
+Full 18-configuration parity, EDA/PCA, and 5-fold stratified CV variance tables are available in [`outputs/summary_report.md`](Probabilistic%20Classification/outputs/summary_report.md).
 
 ## Diagnostic Plots
 
 ### Parity & 5-Fold Cross-Validation Variance
-![Benchmark Parity and CV Variance](outputs/parity_and_cv_variance.png)
-
+![Benchmark Parity and CV Variance](Probabilistic%20Classification/outputs/parity_and_cv_variance.png)
 ### Model Calibration Diagnostics
-![Model Calibration Diagnostics](outputs/calibration_reliability.png)
+![Model Calibration Diagnostics](Probabilistic%20Classification/outputs/calibration_reliability.png)
 
 ### Precision-Recall Trade-offs
-![Precision-Recall Trade-offs](outputs/precision_recall_curves.png)
+![Precision-Recall Trade-offs](Probabilistic%20Classification/outputs/precision_recall_curves.png)
 
 <details>
 <summary><strong>Additional Preprocessing & Dimensionality Reduction Plots (Correlation Filtering & PCA)</strong></summary>
 
-![Feature Correlation Filtering](outputs/corr_filter_breast_cancer.png)
-![PCA Explained Variance Spectra](outputs/pca_variance_spectra.png)
+![Feature Correlation Filtering](Probabilistic%20Classification/outputs/corr_filter_breast_cancer.png)
+![PCA Explained Variance Spectra](Probabilistic%20Classification/outputs/pca_variance_spectra.png)
 
 </details>
 
